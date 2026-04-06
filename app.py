@@ -4,6 +4,10 @@ import pandas as pd
 st.set_page_config(page_title="Amazon Bestselling Books Dashboard", layout="wide")
 
 st.title("📊 Amazon Bestselling Books Dashboard")
+st.markdown("""
+Explore trends in Amazon’s bestselling books.
+Use filters to analyze genres, ratings, pricing, and author popularity.
+""")
 
 # load data
 df = pd.read_csv("data/books.csv")
